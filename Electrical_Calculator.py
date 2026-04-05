@@ -11,7 +11,7 @@ root.geometry("600x600")
 root.configure(bg="white")
 
 # ICON
-root.iconbitmap(r"C:\Users\danua\OneDrive\Pictures\05. LOGO\abb.ico")
+root.iconbitmap("abb.ico")
 
 # =========================
 # STYLE (WHITE CLEAN)
